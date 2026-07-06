@@ -1,0 +1,138 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Sign up</title>
+    <link rel="stylesheet" href="~/css/adminsignupstyle.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+    <div class="mainbox">
+        <h1 class="heading">Signup Here</h1>
+        <br><br><br>
+        <label>Admin Name <span class="warning" id="warning1">(Please enter valid name)</span></label>
+        <br>
+        <input type="text" class="TextBox" id="AdminName">
+        <br><br>
+        <label>Admin Email <span class="warning" id="warning2">(Please enter valid email)</span></label>
+        <br>
+        <input type="email" class="TextBox" id="AdminEmail">
+        <br><br>
+        <label>Password <span class="warning" id="warning3">(Please enter valid password)</span></label>
+        <br>
+        <input type="text" class="TextBox" id="AdminPassword">
+        <br><br>
+        <label>Confirm Password <span class="warning" id="warning4">(Password not match)</span></label>
+        <br>
+        <input type="text" class="TextBox" id="AdminConfirmPassword">
+        <br></br>
+        <label>Subject Name <span class="warning" id="warning5">(Please enter valid subject name)</span></label>
+        <br>
+        <input type="text" class="TextBox" id="AdminSubject">
+        <br><br>
+        <button class="signbutton" id="SignUpBtn">Sign in</button>
+    </div>
+
+    <div class="MsgBox" id="msgbox">
+        <img src="~/lib/yes.png" class="success">
+        <br>
+        <h1 class="heading2">Sign up Successful...!</h1>
+        <br>
+        <button class="signbutton2" id="backtologin">Back To Login</button>
+    </div>
+
+
+    <script>
+        document.getElementById("SignUpBtn").addEventListener("click",()=>{
+
+            // flags
+            let flag1 = false;
+            let flag2 = false;
+            let flag3 = false;
+            let flag4 = false;
+            let flag5 = false;
+
+            let Aname = document.getElementById("AdminName").value;
+            let Amail = document.getElementById("AdminEmail").value;
+            let Apass = document.getElementById("AdminPassword").value;
+            let Aconfirmpass = document.getElementById("AdminConfirmPassword").value;
+            let subjectName = document.getElementById("AdminSubject").value;
+
+            if (Aname == "") {
+                flag1 = false;
+                document.getElementById("warning1").style = "display:inline-block";
+            }
+            else {
+                flag1 = true;
+                document.getElementById("warning1").style = "display:none";
+            }
+
+            if (Amail == "") {
+                flag2 = false;
+                document.getElementById("warning2").style = "display:inline-block";
+            }
+            else {
+                flag2 = true;
+                document.getElementById("warning2").style = "display:none";
+            }
+
+            if (Apass == "") {
+                flag3 = false;
+                document.getElementById("warning3").style = "display:inline-block";
+            }
+            else {
+                flag3 = true;
+                document.getElementById("warning3").style = "display:none";
+            }
+
+            if (Aconfirmpass != Apass) {
+                flag4 = false;
+                document.getElementById("warning4").style = "display:inline-block";
+            }
+            else {
+                flag4 = true;
+                document.getElementById("warning4").style = "display:none";
+            }
+
+            if (subjectName == "") {
+                flag5 = false;
+                document.getElementById("warning5").style = "display:inline-block";
+            }
+            else {
+                flag5 = true;
+                document.getElementById("warning5").style = "display:none";
+            }
+
+            if (flag1 == true && flag2 == true && flag3 == true && flag4 == true && flag5 == true) {
+
+                $.ajax({
+                    type: 'post',
+                    url: '/Quiz/saveInDataBaseAdminSignUpData',
+                    data: { Aemail: Amail, Aname: Aname, Apassword: Apass, Asubject: subjectName },
+                    success: function (data){
+                        if (data.Eflag == true) {
+                            document.getElementById("warning2").innerText = "(Email allredy exist)";
+                            document.getElementById("warning2").style = "display:inline-block";
+                        }
+                        else{
+                            document.getElementById("msgbox").style = "display:block";
+                        }
+                    },
+                    error:function() {
+                        console.log("something wrong happend...!");
+                    }
+                })
+            }
+        })
+
+        document.getElementById("backtologin").addEventListener("click", () => {
+            window.location.href = "/Quiz/showLoginPage";
+        })
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,63 @@
+﻿* {
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    user-select: none;
+}
+
+body {
+    height: 100%;
+    width: 100%;
+    background-color: rgb(22, 22, 31);
+}
+
+.LoginBox {
+    height: 500px;
+    width: 500px;
+    margin-left: 530px;
+    transform: translateY(100px);
+    border: 1px solid rgb(85, 85, 85);
+    border-radius: 10px;
+}
+
+.heading {
+    font-family: 'Inter', sans-serif;
+    color: #fff;
+    transform: translateY(50px);
+    margin-left: 30px;
+}
+
+.LoginBox label {
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    margin-left: 30px;
+}
+
+.TextBox {
+    margin-top: 15px;
+    width: 88%;
+    outline: none;
+    border: 1px solid rgb(85, 85, 85);
+    border-radius: 5px;
+    background-color: transparent;
+    color: #fff;
+    padding: 10px;
+    font-size: 1rem;
+    margin-left: 30px;
+}
+
+.loginbutton {
+    width: 88%;
+    height: 40px;
+    outline: none;
+    border-radius: 10px;
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    background-color: #6C63FF;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    margin-left: 30px;
+}

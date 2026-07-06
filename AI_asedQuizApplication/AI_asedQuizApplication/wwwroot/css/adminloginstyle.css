@@ -1,0 +1,115 @@
+﻿* {
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    user-select: none;
+}
+
+body {
+    height: 100%;
+    width: 100%;
+    background-color: rgb(22, 22, 31);
+}
+
+.LoginBox {
+    height: 440px;
+    width: 500px;
+    margin-left: 530px;
+    transform: translateY(130px);
+    border: 1px solid rgb(85, 85, 85);
+    border-radius: 10px;
+    position:absolute;
+}
+
+.heading {
+    font-family: 'Inter', sans-serif;
+    color: #fff;
+    transform: translateY(50px);
+    margin-left: 30px;
+}
+
+.LoginBox label {
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    margin-left: 30px;
+}
+
+.TextBox {
+    margin-top: 15px;
+    width: 88%;
+    outline: none;
+    border: 1px solid rgb(85, 85, 85);
+    border-radius: 5px;
+    background-color: transparent;
+    color: #fff;
+    padding: 10px;
+    font-size: 1rem;
+    margin-left: 30px;
+}
+
+.loginbutton {
+    width: 88%;
+    height: 40px;
+    outline: none;
+    border-radius: 10px;
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    background-color: #6C63FF;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    margin-left: 30px;
+}
+.warning {
+    font-family: 'Inter', sans-serif;
+    color: rgb(243, 128, 128);
+    display: none;
+}
+.SuucessBox {
+    height: 440px;
+    width: 500px;
+    margin-left: 530px;
+    transform: translateY(130px);
+    border: 1px solid rgb(85, 85, 85);
+    border-radius: 10px;
+    position: relative;
+    background-color: rgb(22, 22, 31);
+    display: none;
+}
+
+.success {
+    height: 100px;
+    margin-left: 200px;
+    transform: translateY(80px);
+}
+
+.heading {
+    text-align: center;
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+}
+
+.adminpagebutton {
+    width: 50%;
+    height: 40px;
+    outline: none;
+    border-radius: 10px;
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    background-color: #6C63FF;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    margin-left: 30px;
+    transform: translateY(50px);
+    margin-left: 120px;
+}
+
+.errormsg {
+    text-align: center;
+    color: rgb(243, 128, 128);
+    font-family: 'Inter', sans-serif;
+    display:none;
+}

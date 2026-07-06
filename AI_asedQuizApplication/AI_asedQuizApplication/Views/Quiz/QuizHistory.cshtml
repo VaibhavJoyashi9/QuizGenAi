@@ -1,0 +1,272 @@
+﻿@model List<AI_asedQuizApplication.Models.QuestionSet>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz History</title>
+    <link rel="stylesheet" href="~/css/StyleQuizHistory.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+    <div class="Parent">
+
+        <!-- vartical navigation -->
+        <div class="Nav">
+            <ul class="NavIcon">
+                <br>
+                <br>
+                <br>
+                <li>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" fill="currentColor" id="HistoryIcon" style="pointer-events: auto;" id="deleteItem"
+                        class="bi bi-clock-history" viewBox="0 0 16 16">
+                        <path
+                            d="M8.515 1.019A7 7 0 0 0 8 1V0a8 8 0 0 1 .589.022zm2.004.45a7 7 0 0 0-.985-.299l.219-.976q.576.129 1.126.342zm1.37.71a7 7 0 0 0-.439-.27l.493-.87a8 8 0 0 1 .979.654l-.615.789a7 7 0 0 0-.418-.302zm1.834 1.79a7 7 0 0 0-.653-.796l.724-.69q.406.429.747.91zm.744 1.352a7 7 0 0 0-.214-.468l.893-.45a8 8 0 0 1 .45 1.088l-.95.313a7 7 0 0 0-.179-.483m.53 2.507a7 7 0 0 0-.1-1.025l.985-.17q.1.58.116 1.17zm-.131 1.538q.05-.254.081-.51l.993.123a8 8 0 0 1-.23 1.155l-.964-.267q.069-.247.12-.501m-.952 2.379q.276-.436.486-.908l.914.405q-.24.54-.555 1.038zm-.964 1.205q.183-.183.35-.378l.758.653a8 8 0 0 1-.401.432z" />
+                        <path d="M8 1a7 7 0 1 0 4.95 11.95l.707.707A8.001 8.001 0 1 1 8 0z" />
+                        <path
+                            d="M7.5 3a.5.5 0 0 1 .5.5v5.21l3.248 1.856a.5.5 0 0 1-.496.868l-3.5-2A.5.5 0 0 1 7 9V3.5a.5.5 0 0 1 .5-.5" />
+                    </svg>
+                </li>
+                <br><br>
+                    <li>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" fill="currentColor" id="Response" style="pointer-events: auto;"
+                            class="bi bi-check-circle-fill" viewBox="0 0 16 16">
+                            <path
+                                d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z" />
+                        </svg>
+                    </li>
+                <br><br>
+                <li>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" fill="currentColor" id="GenerateQuiz" style="pointer-events: auto;"
+                         class="bi bi-highlighter" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd"
+                              d="M11.096.644a2 2 0 0 1 2.791.036l1.433 1.433a2 2 0 0 1 .035 2.791l-.413.435-8.07 8.995a.5.5 0 0 1-.372.166h-3a.5.5 0 0 1-.234-.058l-.412.412A.5.5 0 0 1 2.5 15h-2a.5.5 0 0 1-.354-.854l1.412-1.412A.5.5 0 0 1 1.5 12.5v-3a.5.5 0 0 1 .166-.372l8.995-8.07zm-.115 1.47L2.727 9.52l3.753 3.753 7.406-8.254zm3.585 2.17.064-.068a1 1 0 0 0-.017-1.396L13.18 1.387a1 1 0 0 0-1.396-.018l-.068.065zM5.293 13.5 2.5 10.707v1.586L3.707 13.5z" />
+                    </svg>
+                </li>
+                <br /><br />
+                <li>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" fill="currentColor" id="LogOut" style="pointer-events: auto;"
+                        class="bi bi-person-circle" viewBox="0 0 16 16">
+                        <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0" />
+                        <path fill-rule="evenodd"
+                            d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1" />
+                    </svg>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Quiz History -->
+        <div class="HistoryBlock">
+            <h1 class="HistoryHead">Quiz History</h1>
+            <br><br>
+            <div class="TableBox">
+                <table class="dark-table">
+                    <thead>
+                        <tr>
+                            <th scope="col" style="width: 15%;">Quiz Code</th>
+                            <th scope="col" style="width: 19%;">Quiz Name</th>
+                            <th scope="col" style="width: 10%;">Start Date</th>
+                            <th scope="col" style="width: 10%;">End Date</th>
+                            <th scope="col" style="width: 10%;">Start Time</th>
+                            <th scope="col" style="width: 10%;">End Time</th>
+                            <th scope="col" style="width: 25%;"> Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach(var item in Model){
+                            <tr>
+                                <th scope="row">@item.QuizCode</th>
+                                <td>@item.QuizName</td>
+                                <td>@item.StartDate</td>
+                                <td>@item.EndDate</td>
+                                <td>@item.StartTime</td>
+                                <td>@item.EndTime</td>
+                                <td>
+                                    <button type="submit" class="SubmitButton" id="ShowButton" onclick="showButton(this)">Show </button>
+                                    <button type="submit" class="SubmitButton" style="margin-left: 10px;" id="RescheduleButton" onclick="rescheduleButton(this)">
+                                        Reschedule
+                                    </button>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-trash" viewBox="0 0 16 16" style="color:#fff;transform:translateY(10px);margin-left:10px;pointer-events:points;cursor:pointer" onclick="deleteTableRecord(this)">
+                                        <path d="M5.5 5.5A.5.5 0 0 1 6 6v6a.5.5 0 0 1-1 0V6a.5.5 0 0 1 .5-.5m2.5 0a.5.5 0 0 1 .5.5v6a.5.5 0 0 1-1 0V6a.5.5 0 0 1 .5-.5m3 .5a.5.5 0 0 0-1 0v6a.5.5 0 0 0 1 0z" />
+                                        <path d="M14.5 3a1 1 0 0 1-1 1H13v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V4h-.5a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1H6a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1h3.5a1 1 0 0 1 1 1zM4.118 4 4 4.059V13a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V4.059L11.882 4zM2.5 3h11V2h-11z" />
+                                    </svg>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+            <!-- Schedule Question -->
+            <div class="ScheduleBox" id="MainScheduleBox">
+                <h1 class="UpdateBox">Update Schedule</h1>
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" id="CloseButton"
+                    class="bi bi-x-circle-fill" viewBox="0 0 16 16"
+                    style="color:#fff;margin-left:440px;transform:translateY(-4px)">
+                    <path
+                        d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M5.354 4.646a.5.5 0 1 0-.708.708L7.293 8l-2.647 2.646a.5.5 0 0 0 .708.708L8 8.707l2.646 2.647a.5.5 0 0 0 .708-.708L8.707 8l2.647-2.646a.5.5 0 0 0-.708-.708L8 7.293z" />
+                </svg>
+                <br><br><br>
+                <div class="FormDesign">
+                    <label>Quiz Start Date <span id="warning1" class="Warn">(Please Enter Start Date)</span></label>
+                    <br>
+                    <input type="date" class="TextBox" id="Sdate">
+                    <br><br>
+                    <label>Quiz End Date <span id="warning2" class="Warn">(Please Enter End Date)</span></label>
+                    <br>
+                    <input type="date" class="TextBox" id="Edate">
+                    <br><br>
+                    <label>Quiz Start Time <span id="warning3" class="Warn">(Please Enter Start Time)</span></label>
+                    <br>
+                    <input type="time" class="TextBox" id="Stime">
+                    <br><br>
+                    <label>Quiz End Time <span id="warning4" class="Warn">(Please Enter End Time)</span></label>
+                    <br>
+                    <input type="time" class="TextBox" id="Etime">
+                    <br><br>
+                    <button id="updateSchedule">Update Schedule</button>
+                    <br><br>
+                    <h1 class="Smsg" id="SuccessMsg">Schedule Updated Successfully...!</h1>
+                </div>
+            </div>
+        </div>
+
+        <script>
+            
+            function rescheduleButton(button) {
+                let row = button.parentNode.parentNode;
+                let QuizCode = row.cells[0].innerText;
+                sessionStorage.setItem("QuizCode", QuizCode);
+
+                document.getElementById("MainScheduleBox").style = "display:block";
+            }
+
+            document.getElementById("CloseButton").addEventListener("click",()=>{
+                document.getElementById("MainScheduleBox").style = "display:none";
+                let email =  sessionStorage.getItem("AdminEmail");
+                window.location.href = "/Quiz/showHistory?email="+email;
+            })
+
+            document.getElementById("updateSchedule").addEventListener("click", () => {
+                
+                // flag
+                let flag1 = false;
+                let flag2 = false;
+                let flag3 = false;
+                let flag4 = false;
+
+                let Sdate = document.getElementById("Sdate").value;
+                let Edate = document.getElementById("Edate").value;
+                let Stime = document.getElementById("Stime").value;
+                let Etime = document.getElementById("Etime").value;
+                let Code = sessionStorage.getItem("QuizCode");
+
+                if (Sdate=="")
+                {
+                    flag1 = false;
+                    document.getElementById("warning1").style = "display:inline-block";
+                }
+                else{
+                    flag1 = true;
+                    document.getElementById("warning1").style = "display:none";
+                }
+
+                if (Edate == "") {
+                    flag2 = false;
+                    document.getElementById("warning2").style = "display:inline-block";
+                }
+                else {
+                    flag2 = true;
+                    document.getElementById("warning2").style = "display:none";
+                }
+
+                if (Stime == "") {
+                    flag3 = false;
+                    document.getElementById("warning3").style = "display:inline-block";
+                }
+                else {
+                    flag3 = true;
+                    document.getElementById("warning3").style = "display:none";
+                }
+
+                if (Etime == "") {
+                    flag4 = false;
+                    document.getElementById("warning4").style = "display:inline-block";
+                }
+                else {
+                    flag4= true;
+                    document.getElementById("warning4").style = "display:none";
+                }
+
+                if(flag1==true && flag2==true && flag3==true && flag4==true)
+                {
+                    $.ajax({
+                        type:'post',
+                        url:'/Quiz/updateSchedule',
+                        data: {Code:Code,Sdate:Sdate,Edate:Edate,Stime:Stime,Etime:Etime},
+                        success:function(data){
+                            if (data.flag==true) {
+                                document.getElementById("SuccessMsg").innerText = "Schedule Updated Successfully...!";
+                                document.getElementById("SuccessMsg").style = "display:block";
+                                
+                            }
+                            else{
+                                document.getElementById("SuccessMsg").innerText = "Schedule Updated Not Successfully...!";
+                                document.getElementById("SuccessMsg").style = "color:#f06e6c";
+                                document.getElementById("SuccessMsg").style = "display:block";
+                            }
+                        },
+                        error: function () {
+                            console.log("something wrong...!");
+                        }
+                    })
+                }
+            })
+
+            // delete iteam
+            function deleteTableRecord(button) { 
+
+                let row = button.parentElement.parentElement;
+                let QuizCode = row.cells[0].innerText;
+
+                $.ajax({
+                    type:'post',
+                    url:'/Quiz/DeleteQuizRecord',
+                    data: {code:QuizCode},
+                    success:function(data)
+                    {
+                        location.reload();
+                        console.log("success");
+                    },
+                    error:function(){
+                        console.log("error occur");
+                    }
+                })
+            }
+
+            function showButton(button){
+                let row = button.parentNode.parentNode;
+                let code = row.cells[0].innerText;
+                window.location.href = "/Quiz/showDetail?code="+code;
+            }
+
+            // generate quiz
+            document.getElementById("GenerateQuiz").addEventListener("click",()=> {
+                window.location.href = "/Quiz/showPage";
+            })
+
+            // response redirect
+            document.getElementById("Response").addEventListener("click", function () {
+                window.location.href = "/Quiz/showResponsePage";
+            });
+
+            // Logout
+            document.getElementById("LogOut").addEventListener("click", function () {
+                window.location.href = "/Quiz/showAdminLoginPage";
+            });
+
+        </script>
+</body>
+
+</html>

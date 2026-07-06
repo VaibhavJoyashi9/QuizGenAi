@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\AI_asedQuizApplication",
+    "\\AI_asedQuizApplication\\AI_asedQuizApplication",
+    "\\AI_asedQuizApplication\\AI_asedQuizApplication\\Controllers",
+    "\\AI_asedQuizApplication\\AI_asedQuizApplication\\Views",
+    "\\AI_asedQuizApplication\\AI_asedQuizApplication\\Views\\Quiz"
+  ],
+  "SelectedNode": "\\AI_asedQuizApplication\\AI_asedQuizApplication\\Controllers\\QuizController.cs",
+  "PreviewInSolutionExplorer": false
+}

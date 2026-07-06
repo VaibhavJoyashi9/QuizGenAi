@@ -1,0 +1,63 @@
+﻿* {
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    user-select: none;
+}
+
+body {
+    height: 100%;
+    width: 100%;
+    background-color: rgb(22, 22, 31);
+}
+
+.MainData {
+    height: 330px;
+    width: 930px;
+    border: 1px solid red;
+    margin-left: 320px;
+    border-radius: 20px;
+    border: 1px solid rgb(85, 85, 85);
+}
+
+.heading {
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    transform: translateY(20px);
+    margin-left: 20px;
+}
+
+.infotitle {
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    transform: translateY(20px);
+    margin-left: 25px;
+}
+
+.QuestionSet {
+    height: auto;
+    width: 930px;
+    border: 1px solid red;
+    margin-left: 320px;
+    border-radius: 20px;
+    border: 1px solid rgb(85, 85, 85);
+}
+
+.Btn {
+    width: 10%;
+    height: 35px;
+    outline: none;
+    border-radius: 10px;
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    background-color: #6C63FF;
+    font-size: 16px;
+    /* Adjust font size as needed */
+    font-weight: bold;
+    border: none;
+    margin-left: 320px;
+}

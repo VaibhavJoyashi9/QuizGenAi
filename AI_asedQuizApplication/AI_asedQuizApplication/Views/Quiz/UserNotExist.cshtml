@@ -1,0 +1,22 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Not Exist</title>
+    <link rel="stylesheet" href="~/css/UserNotExistStyle.css">
+</head>
+<body>
+    <img src="~/lib/usernotfound.png" class="Img">
+    <h1 class="heading">User Not Found....! Check Your credentials Again.....</h1>
+    <br>
+    <br>
+    <Button class="loginbutton" id="backtologin">Back To Login</Button>
+
+    <script>
+        document.getElementById("backtologin").addEventListener("click", () => {
+            window.location.href = "/Quiz/showLoginPageUser";
+        })
+    </script>
+</body>
+</html>

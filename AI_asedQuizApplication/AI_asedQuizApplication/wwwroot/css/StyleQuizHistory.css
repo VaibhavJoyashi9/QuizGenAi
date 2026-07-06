@@ -1,0 +1,206 @@
+﻿* {
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    user-select: none;
+}
+
+body {
+    height: 100%;
+    width: 100%;
+    background-color: rgb(22, 22, 31);
+}
+
+.Parent {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    position: absolute;
+}
+
+.Nav {
+    height: 100%;
+    width: 5%;
+    /*border: 1px solid rgb(85, 85, 85);*/
+    background-color: #282828;
+    position: relative;
+    border-radius: 0px;
+}
+
+.NavIcon {
+    list-style: none;
+    margin-left: 20px;
+}
+
+    .NavIcon li {
+        color: #fff;
+        transform: translateY(200px);
+    }
+
+.HistoryBlock {
+    height: 85%;
+    margin-left: 80px;
+    width: 85%;
+    transform: translateY(50px);
+}
+
+.HistoryHead {
+    font-family: 'Inter', sans-serif;
+    color: #fff;
+}
+
+.TableBox {
+    height: 87%;
+    width: 100%;
+    overflow-y: scroll;
+    border-radius: 10px;
+    background-color: transparent;
+}
+
+    .TableBox::-webkit-scrollbar {
+        width: 8px;
+    }
+
+    .TableBox::-webkit-scrollbar-track {
+        background: #f0f0f0;
+        border-radius: 10px;
+    }
+
+    .TableBox::-webkit-scrollbar-thumb {
+        background: #888;
+        border-radius: 10px;
+    }
+
+        .TableBox::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+
+.dark-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #212529;
+    color: #f8f9fa;
+    font-family: Arial, sans-serif;
+}
+
+    .dark-table th,
+    .dark-table td {
+        padding: 12px 15px;
+        text-align: left;
+    }
+
+    .dark-table thead th {
+        font-weight: bold;
+        color: #ced4da;
+        border-bottom: 1px solid #495057;
+    }
+
+.table-body-scroll {
+    max-height: 300px;
+    overflow-y: auto;
+    display: block;
+    width: 100%;
+}
+
+
+
+.table-body-scroll tr {
+    border-bottom: 1px solid #495057;
+}
+
+        .table-body-scroll tr:last-child {
+            border-bottom: none;
+        }
+
+    .table-body-scroll td,
+    .table-body-scroll th {
+        width: auto;
+    }
+
+.SubmitButton {
+    width: 40%;
+    height: 35px;
+    outline: none;
+    border-radius: 10px;
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    background-color: #6C63FF;
+    font-size: 16px;
+    /* Adjust font size as needed */
+    font-weight: bold;
+    border: none;
+}
+
+.ScheduleBox {
+    background-color: red;
+    width: 500px;
+    height: 600px;
+    position: relative;
+    transform: translateY(-590px);
+    margin-left: 360px;
+    border: 1px solid white;
+    background-color: rgb(22, 22, 31);
+    border-radius: 30px;
+    display: none;
+    transition: ease-in-out;
+}
+
+.UpdateBox {
+    font-family: 'Inter', sans-serif;
+    color: #fff;
+    margin-left: 30px;
+    transform: translateY(30px);
+}
+
+.FormDesign {
+    margin-left: 23px;
+}
+
+.TextBox {
+    margin-top: 15px;
+    width: 95%;
+    outline: none;
+    border: 1px solid rgb(85, 85, 85);
+    border-radius: 5px;
+    background-color: transparent;
+    color: #fff;
+    padding: 10px;
+    font-size: 1rem;
+}
+
+.FormDesign label {
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+}
+
+.FormDesign button {
+    width: 95%;
+    height: 45px;
+    outline: none;
+    border-radius: 10px;
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    background-color: #6C63FF;
+    font-size: 16px; /* Adjust font size as needed */
+    font-weight: bold;
+    border: none;
+}
+
+.Smsg {
+    text-align: center;
+    color: rgb(137, 243, 137);
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    margin-left: -30px;
+    display: none;
+    
+}
+
+.FormDesign span {
+    color: #f06e6c;
+    font-family: 'Inter', sans-serif;
+    display: none;
+    
+}

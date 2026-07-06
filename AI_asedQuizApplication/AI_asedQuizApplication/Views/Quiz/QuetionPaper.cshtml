@@ -1,0 +1,110 @@
+﻿@model List<AI_asedQuizApplication.Models.QuizQustionSetShow>;
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Question Show</title>
+    <link rel="stylesheet" href="~/css/QuestionPaper.css">
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <br><br>
+    <div class="MainData">
+        <h1 class="heading">Student Details</h1>
+        <br><br>
+        <h2 class="infotitle">Name <span style="margin-left:30px">:</span><span style="margin-left:20px">@ViewBag.UserName </span></h2>
+        <br>
+        <h2 class="infotitle">Roll No. <span style="margin-left:18px">:</span><span style="margin-left:20px">@ViewBag.UserEmail</span></h2>
+        <br>
+        <h2 class="infotitle">Email    <span style="margin-left:32px">:</span><span style="margin-left:20px">@ViewBag.UserRoll</span></h2>
+        <br>
+        
+        <!-- Imp values -->
+        <input type="hidden" value=@ViewBag.QuizCode id="QuizCode" />
+        <input type="hidden" value=@ViewBag.UserName id="UserName" />
+        <input type="hidden" value=@ViewBag.UserEmail id="UserEmail" />
+        <input type="hidden" value=@ViewBag.UserRoll id="UserRoll" />
+
+    </div>
+    <br><br>
+    <div class="QuestionSet" id="QuestionSet">
+        <h1 class="heading">Question Set</h1>
+        <br><br><br>
+
+        @{
+            int num = 1;
+        }
+        <!-- Loop -->
+        @foreach(var item in Model)
+        {
+            String selectId = num + "select";
+            String answerId = num + "answer";
+            <h2 class="infotitle">Q. @item.question</h2>
+            <select class="form-select" id=@selectId>
+                <option>@item.option1</option>
+                <option>@item.option2</option>
+                <option>@item.option3</option>
+                <option>@item.option4</option>
+            </select>
+            <br>
+            <input type="hidden" class="AnswerBox" value=@item.answer id=@answerId>
+            <br />
+            <input type="hidden" class="AnswerBox" value=@num>
+            num = num + 1;
+        }
+        <!-- Loop -->
+    </div>
+    <br><br>
+        <button class="Btn" id="SaveQuiz">Submit Quiz</button>
+    <br><br><br>
+
+    <script>
+        document.getElementById("SaveQuiz").addEventListener("click", () => {
+            let total = document.getElementById("QuestionSet").lastElementChild.value;
+            let score = 0;
+            for (let i = 1; i <= total;i++)
+            {
+                let selectanswer = i+"select";
+                let Mainanswer = i+"answer"; 
+
+                let Useranswer = document.getElementById(selectanswer).value;
+                let FinalAnswer = document.getElementById(Mainanswer).value;
+
+                if (Useranswer == FinalAnswer) {
+                    score = score + 1;
+                }
+                else{
+
+                }
+            }
+
+            // get data
+            let username = document.getElementById("UserName").value;
+            let useremail = document.getElementById("UserEmail").value;
+            let userroll = document.getElementById("UserRoll").value;
+            let quizcode = document.getElementById("QuizCode").value;
+            // send this all to backend
+            $.ajax({
+                type:'post',
+                url:'/Quiz/SaveRespnse',
+                data: { username: username, useremail: useremail, userroll: userroll, quizcode: quizcode ,score:score},
+                success: function (data) { 
+                    if (data.flag == true) {
+                        window.location.href = "/Quiz/submissionSuccess";
+                    }
+                    else {
+
+                    }
+                },
+                error:function(){
+                    console.log("Some error occur");
+                }
+            })
+
+        })
+    </script>
+
+</body>
+</html>

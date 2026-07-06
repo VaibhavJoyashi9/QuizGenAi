@@ -1,0 +1,64 @@
+﻿@model List<AI_asedQuizApplication.Models.QuizQustionSetShow>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Question Show</title>
+    <link rel="stylesheet" href="~/css/StyleQuizQuestionShow.css">
+</head>
+<body>
+    <br>
+    <br>
+    <div class="MainData">
+        <h1 class="heading">Quiz Detail</h1>
+        <br><br>
+        <h2 class="infotitle">Quiz Name  <span style="margin-left:30px">:</span> <span style="margin-left:20px">@ViewBag.name</span></h2>
+        <br>
+        <h2 class="infotitle">Start Date <span style="margin-left:35px">:</span> <span style="margin-left:20px">@ViewBag.sdate</span></h2>
+        <br>
+        <h2 class="infotitle">End Date   <span style="margin-left:43px">:</span> <span style="margin-left:20px">@ViewBag.edate</span></h2>
+        <br>
+        <h2 class="infotitle">Start Time <span style="margin-left:32px">:</span> <span style="margin-left:20px">@ViewBag.stime</span></h2>
+        <br>
+        <h2 class="infotitle">End Time   <span style="margin-left:40px">:</span> <span style="margin-left:20px">@ViewBag.etime</span></h2>
+        <br>
+        <h2 class="infotitle">Quiz Code  <span style="margin-left:33px">:</span> <span style="margin-left:20px">@ViewBag.code</span></h2>
+        <br>
+    </div>
+    <br>
+    <br>
+    <div class="QuestionSet">
+        <h1 class="heading">Question Set</h1>
+        <br /><br />
+        @foreach(var item in Model)
+        {
+            <h2 class="infotitle">Q. @item.question</h2>
+            <br>
+            <h2 class="infotitle">A. @item.option1</h2>
+            <br>
+            <h2 class="infotitle">B. @item.option2</h2>
+            <br>
+            <h2 class="infotitle">C. @item.option3</h2>
+            <br>
+            <h2 class="infotitle">D. @item.option4</h2>
+            <br>
+            <h2 class="infotitle">Answer : @item.answer</h2>
+            <br><br>
+        }
+    </div>
+    <br>
+    <br>
+    <button class="Btn" id="btn">Go Back</button>
+    <br>
+    <br>
+    <br>
+
+    <script>
+        document.getElementById("btn").addEventListener("click",()=>{
+            let email = sessionStorage.getItem("AdminEmail");
+            window.location.href = "/Quiz/showHistory?email=" + email;
+        })
+    </script>
+</body>
+</html>

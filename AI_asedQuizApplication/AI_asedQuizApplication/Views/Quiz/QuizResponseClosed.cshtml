@@ -1,0 +1,22 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>time over</title>
+    <link rel="stylesheet" href="~/css/QuizResponseClosedStyle.css">
+</head>
+<body>
+    <img src="~/lib/timeover.png" class="Img">
+    <h1 class="heading">Quiz Time Over....! Contact Quiz Owner.....</h1>
+    <br>
+    <br>
+    <Button class="loginbutton" id="backtologin">Back To Login</Button>
+
+    <script>
+        document.getElementById("backtologin").addEventListener("click",()=>{
+            window.location.href = "/Quiz/showLoginPageUser";
+        })
+    </script>
+</body>
+</html>

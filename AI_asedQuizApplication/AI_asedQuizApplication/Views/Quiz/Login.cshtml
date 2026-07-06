@@ -1,0 +1,39 @@
+﻿@model AI_asedQuizApplication.Models.Login
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="~/css/stylelogin.css">
+</head>
+
+<body>
+    <div class="LoginBox">
+        <form mwthod="post" asp-action="showDesiredPage" asp-controller="Quiz">
+        <h1 class="heading">Login Here</h1>
+        <br><br><br><br><br>
+        <label>User Email </label>
+        <br>
+        <input type="email" class="TextBox" asp-for="email" required>
+        <br><br>
+            <label>Password</label>
+        <br>
+            <input type="text" class="TextBox" asp-for="password" required>
+        <br><br>
+            <label>Quiz Code</label>
+        <br>
+            <input type="text" class="TextBox" asp-for="code" required>
+        <br><br>
+        <button class="loginbutton" type="submit">Log in</button>
+        </form>
+    </div>
+    <p style="color:#fff;margin-left:530px;transform:translateY(120px);font-family: 'Inter', sans-serif;" id="MainPageRedirect">⟵ Back To Main Page</p>
+</body>
+<script>
+    document.getElementById("MainPageRedirect").addEventListener("click", () => {
+        window.location.href = "/Quiz/MainEntryPage";
+    })
+</script>
+</html>

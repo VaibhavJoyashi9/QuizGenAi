@@ -1,0 +1,339 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>index</title>
+    <link rel="stylesheet" href="~/css/StyleGenerateQuestion.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+    <div class="Parent">
+
+        <!-- vartical navigation -->
+        <div class="Nav">
+            <ul class="NavIcon">
+                 <br><br><br>
+                <li>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" fill="currentColor" id="HistoryIcon" style="pointer-events: auto;"
+                         class="bi bi-clock-history" viewBox="0 0 16 16">
+                        <path d="M8.515 1.019A7 7 0 0 0 8 1V0a8 8 0 0 1 .589.022zm2.004.45a7 7 0 0 0-.985-.299l.219-.976q.576.129 1.126.342zm1.37.71a7 7 0 0 0-.439-.27l.493-.87a8 8 0 0 1 .979.654l-.615.789a7 7 0 0 0-.418-.302zm1.834 1.79a7 7 0 0 0-.653-.796l.724-.69q.406.429.747.91zm.744 1.352a7 7 0 0 0-.214-.468l.893-.45a8 8 0 0 1 .45 1.088l-.95.313a7 7 0 0 0-.179-.483m.53 2.507a7 7 0 0 0-.1-1.025l.985-.17q.1.58.116 1.17zm-.131 1.538q.05-.254.081-.51l.993.123a8 8 0 0 1-.23 1.155l-.964-.267q.069-.247.12-.501m-.952 2.379q.276-.436.486-.908l.914.405q-.24.54-.555 1.038zm-.964 1.205q.183-.183.35-.378l.758.653a8 8 0 0 1-.401.432z" />
+                        <path d="M8 1a7 7 0 1 0 4.95 11.95l.707.707A8.001 8.001 0 1 1 8 0z" />
+                        <path d="M7.5 3a.5.5 0 0 1 .5.5v5.21l3.248 1.856a.5.5 0 0 1-.496.868l-3.5-2A.5.5 0 0 1 7 9V3.5a.5.5 0 0 1 .5-.5" />
+                    </svg>
+                </li>
+                <br>
+                <br>
+                <li>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" fill="currentColor" id="Response" style="pointer-events: auto;"
+                         class="bi bi-check-circle-fill" viewBox="0 0 16 16">
+                        <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z" />
+                    </svg>
+                </li>
+                <br>
+                <br>
+                <li>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" fill="currentColor" id="GenerateQuiz" style="pointer-events: auto;"
+                         class="bi bi-highlighter" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd"
+                              d="M11.096.644a2 2 0 0 1 2.791.036l1.433 1.433a2 2 0 0 1 .035 2.791l-.413.435-8.07 8.995a.5.5 0 0 1-.372.166h-3a.5.5 0 0 1-.234-.058l-.412.412A.5.5 0 0 1 2.5 15h-2a.5.5 0 0 1-.354-.854l1.412-1.412A.5.5 0 0 1 1.5 12.5v-3a.5.5 0 0 1 .166-.372l8.995-8.07zm-.115 1.47L2.727 9.52l3.753 3.753 7.406-8.254zm3.585 2.17.064-.068a1 1 0 0 0-.017-1.396L13.18 1.387a1 1 0 0 0-1.396-.018l-.068.065zM5.293 13.5 2.5 10.707v1.586L3.707 13.5z" />
+                    </svg>
+                </li>
+                <br /><br />
+                <li>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" fill="currentColor" id="LogOut" style="pointer-events: auto;"
+                         class="bi bi-person-circle" viewBox="0 0 16 16">
+                        <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0" />
+                        <path fill-rule="evenodd"
+                              d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1" />
+                    </svg>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Form Section -->
+        <div class="FormBox">
+
+            <h1 class="FormHead">Question Generator</h1>
+            <br><br>
+            <div class="FormDesign">
+                <label>Content <span class="SpanStyle" id="warning1">(Please Enter Content)</span></label>
+                <br>
+                <textarea rows="5" cols="40" id="Content" required> </textarea>
+                <br><br>
+                <label>Quiz Name <span class="SpanStyle" id="warning2">(Please Entre Quiz Name)</span></label>
+                <br>
+                <input type="text" class="TextBox" id="Name" required>
+                <br><br>
+                <label>Total Question <span class="SpanStyle" id="warning3">(Please Entre Valid Total Question)</span></label>
+                <br>
+                <input type="text" class="TextBox" id="TotalQuestion" required>
+                <br><br>
+                <label>Difficulty level</label>
+                <br>
+                <select class="form-select" aria-label="Default select example" id="Difficulty" required>
+                    <option value="Easy">Easy</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Difficult">Difficult</option>
+                </select>
+                <br>
+                <label>Quiz Start Date <span class="SpanStyle" id="warning4">(Please Entre Valid Date)</span></label>
+                <br>
+                <input type="date" class="TextBox" id="Sdate" required>
+                <br><br>
+                <label>Quiz End Date <span class="SpanStyle" id="warning5">(Please Entre Valid Date)</span</label>
+                <br>
+                <input type="date" class="TextBox" id="Edate" required>
+                <br><br>
+                <label>Quiz Start Time <span class="SpanStyle" id="warning6">(Please Entre Valid Time)</span</label>
+                <br>
+                <input type="time" class="TextBox" id="Stime" required>
+                <br><br>
+                <label>Quiz End Time <span class="SpanStyle" id="warning7">(Please Entre Valid Time)</span</label>
+                <br>
+                <input type="time" class="TextBox" id="Etime" required>
+                <br><br>
+                <label>Quiz Code <span class="SpanStyle" id="warning8">(Quiz Code Allready Exists)</span></label>
+                <br>
+                <input type="text" class="TextBox" id="Qcode" required>
+                <br><br>
+                <button id="GenerateQuizButton">Generate Quiz</button>
+            </div>
+        </div>
+
+        <!-- Ai generated question section -->
+        <div class="QuestionBox">
+            <br>
+            <table class="dark-table" id="table">
+                <tbody>
+                
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById("GenerateQuizButton").addEventListener("click", () => {
+            
+
+            // get Data from fields
+            let Content = document.getElementById("Content").value;
+            let Name = document.getElementById("Name").value;
+            let TotalQuestion = parseInt(document.getElementById("TotalQuestion").value);
+
+            let Difficulty = document.getElementById("Difficulty").value;
+            let Sdate = document.getElementById("Sdate").value;
+            let Edate = document.getElementById("Edate").value;
+
+            let Stime = document.getElementById("Stime").value;
+            let Etime = document.getElementById("Etime").value;
+            let Qcode = document.getElementById("Qcode").value;
+
+            let adminemail = sessionStorage.getItem("AdminEmail"); // update 2.1 change line
+
+
+            // field check varaible
+            let flag1 = false;
+            let flag2 = false;
+            let flag3 = false;
+            let flag4 = false;
+            let flag5 = false;
+            let flag6 = false;
+            let flag7 = false;
+            let flag8 = false;
+
+
+
+            // field checking
+            if (document.getElementById("Content").value.trim() != "") {
+                document.getElementById("warning1").style = "color:transparent";
+                flag1 = true;
+            }
+            else { 
+                 document.getElementById("warning1").style = "color:rgb(243, 128, 128)";
+                flag1 = false;
+            }
+
+            if (document.getElementById("Name").value != "") {
+                document.getElementById("warning2").style = "color:transparent";
+                flag2 = true;
+            }
+            else { 
+                 document.getElementById("warning2").style = "color:rgb(243, 128, 128)";
+                flag2 = false;
+            }
+
+            if (document.getElementById("TotalQuestion").value != "") {
+                document.getElementById("warning3").style = "color:transparent";
+                flag3 = true;
+            }
+            else { 
+                 document.getElementById("warning3").style = "color:rgb(243, 128, 128)";
+                flag3 = false;
+            }
+
+            if (document.getElementById("Sdate").value != "") {
+                document.getElementById("warning4").style = "color:transparent";
+                flag4 = true;
+            }
+            else { 
+                 document.getElementById("warning4").style = "color:rgb(243, 128, 128)";
+                flag4 = false;
+            }
+
+            if (document.getElementById("Edate").value != "") {
+                document.getElementById("warning5").style = "color:transparent";
+                flag5 = true;
+            }
+            else { 
+                 document.getElementById("warning5").style = "color:rgb(243, 128, 128)";
+                flag5 = false;
+            }
+
+            if (document.getElementById("Stime").value != "") {
+                document.getElementById("warning6").style = "color:transparent";
+                flag6 = true;
+            }
+            else { 
+                 document.getElementById("warning6").style = "color:rgb(243, 128, 128)";
+                flag6 = false;
+            }
+
+            if (document.getElementById("Etime").value != "") {
+                document.getElementById("warning7").style = "color:transparent";
+                flag7 = true;
+            }
+            else { 
+                 document.getElementById("warning7").style = "color:rgb(243, 128, 128)";
+                flag7 = false;
+            }
+
+            if (document.getElementById("Qcode").value != "") {
+                document.getElementById("warning8").style = "color:transparent";
+                flag8 = true;
+            }
+            else { 
+                 document.getElementById("warning8").innerText="(Please Enter Quiz Code)";
+                 document.getElementById("warning8").style = "color:rgb(243, 128, 128)";
+                flag8 = false;
+            }
+
+            if (flag1==true && flag2==true && flag3==true && flag4==true && flag5==true && flag6==true && flag7==true && flag8==true ) {
+                
+                // set session
+                 sessionStorage.setItem("Code", Qcode);
+
+                // Database Save AJAX
+                $.ajax({
+                    type: 'post',
+                    url: '/Quiz/submitData',
+                    data: { QuizName: Name, StartDate: Sdate, EndDate: Edate, StartTime: Stime, EndTime: Etime, QuizCode: Qcode,email: adminemail}, // update 2.1 change line
+                    
+
+                    success: function (data) {
+                        if (data.flag == true) {
+                            console.log("data save");
+                            document.getElementById("warning8").innerText = "(Quiz Code Allready Exists)";
+                            document.getElementById("warning8").style = "color:transparent";
+
+                            // question generation
+                            let HtmlCode = '';
+                            $.ajax({
+                                type: 'post',
+                                url: 'http://127.0.0.1:5000/generate-mcq',
+                                contentType: "application/json",
+                                data: JSON.stringify({
+                                    content: Content,
+                                    num_questions: TotalQuestion,
+                                    difficulty: Difficulty
+                                }),
+                                success: function (data) {
+                                    let index = 1;
+                                    data.forEach(item => {
+                                        HtmlCode += `<tr><td>${index}. ${item.question}</td><td>A. ${item.option1}</td><td>B. ${item.option2}</td><td>C. ${item.option3}</td><td>D. ${item.option4}</td><td>Answer : ${item.answer}</td><td><button class='SubmitButton' onclick='saveToDataBase(this)'>Save To Database </button> <span class='SaveLabel'>Saved In Database</span><br><br></td></tr>`;
+                                        index = index + 1;
+                                    })
+                                    document.querySelector("#table tbody").innerHTML = HtmlCode;
+                                },
+                                error: function () {
+                                    console.log("something wrong....!");
+                                }
+                            })
+                        }
+                        else {
+                            document.getElementById("warning8").innerText = "(Quiz Code Allready Exists)";
+                            document.getElementById("warning8").style = "color:rgb(243, 128, 128)";
+                        }
+                    },
+                    error: function () {
+                        console.log("something wrong....!");
+                    }
+                })
+            }
+        })
+
+        // save quiz to database
+
+        function saveToDataBase(button)
+        {
+            let row = button.parentNode.parentNode;
+
+            // data get
+            let question = row.cells[0].innerText;
+            let option1 = row.cells[1].innerText;
+            let option2 = row.cells[2].innerText;
+            let option3 = row.cells[3].innerText;
+            let option4 = row.cells[4].innerText;
+            let answer = row.cells[5].innerText;
+
+            // remove suffix
+            let Updatequestion = question.substring(3);
+            let Updateoption1 = option1.substring(3);
+            let Updateoption2 = option2.substring(3);
+            let Updateoption3 = option3.substring(3);
+            let Updateoption4 = option4.substring(3);
+            let Updateanswer = answer.substring(9);
+            let quizcode = sessionStorage.getItem("Code");
+            let adminemail = sessionStorage.getItem("AdminEmail"); 
+
+            $.ajax({
+                type:'post',
+                url:'/Quiz/saveQuestion',
+                data: {Question:Updatequestion,Option1:Updateoption1,Option2:Updateoption2,Option3:Updateoption3,Option4:Updateoption4,Answer:Updateanswer,QuizCode:quizcode,email:adminemail},
+                success: function(data){
+                    if (data.flag == true) {
+                        let span = button.nextElementSibling;
+                        span.style.color = "#98FB98";
+                    }
+                },
+                error: function () {
+                    console.log("something is wrong");
+                }
+            })
+
+        }
+
+      
+                // History Redirect
+                document.getElementById("HistoryIcon").addEventListener("click", function () {
+                    let email = sessionStorage.getItem("AdminEmail");
+                    window.location.href = "/Quiz/showHistory?email="+email;
+                });
+
+               // response redirect
+                document.getElementById("Response").addEventListener("click", function () {
+                    window.location.href = "/Quiz/showResponsePage";
+                });
+
+                // Logout
+                document.getElementById("LogOut").addEventListener("click", function () {
+                    window.location.href = "/Quiz/showAdminLoginPage";
+                });
+
+    </script>
+
+</body>
+
+</html>

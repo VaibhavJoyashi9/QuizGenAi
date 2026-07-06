@@ -1,0 +1,264 @@
+﻿* {
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    height: 100%;
+    width: 100%;
+    ;
+}
+
+#First {
+    height: 695px;
+    width: 100%;
+    background-color: black;
+}
+
+.MainBox {
+    height: 695px;
+    width: 100%;
+    position: absolute;
+    overflow: hidden;
+}
+
+.ContentBox {
+    height: 695px;
+    width: 100%;
+    position: relative;
+}
+
+.VideosStyle {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.heading {
+    text-align: center;
+    color: #fff;
+    font-family: "Audiowide", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 60px;
+    transform: translateY(240px);
+}
+
+.tagline {
+    text-align: center;
+    color: #fff;
+    font-family: "Audiowide", sans-serif;
+    transform: translateY(260px);
+    font-size: 20px;
+}
+
+.ButtonList {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    transform: translateY(280px);
+}
+
+    .ButtonList li {
+        padding: 10px;
+    }
+
+.ButtonLogin {
+    width: 140px;
+    height: 50px;
+    border-radius: 40px;
+    background-color: rgb(22, 22, 31);
+    color: #fff;
+    font-family: "Audiowide", sans-serif;
+    font-size: 15px;
+}
+
+.ButtonSignup {
+    width: 140px;
+    height: 50px;
+    border-radius: 40px;
+    font-family: "Audiowide", sans-serif;
+    font-size: 15px;
+    color: #000;
+}
+
+#Second {
+    height: 695px;
+    width: 100%;
+    background-color: black;
+}
+
+.heading2 {
+    text-align: center;
+    color: #fff;
+    font-family: "Audiowide", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 40px;
+}
+
+.featureCard {
+    list-style: none;
+    justify-content: space-evenly;
+    display: flex;
+    transform: translateY(60px);
+    gap: 20px;
+    padding: 0;
+}
+
+.BoxCard {
+    height: 400px;
+    width: 300px;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    background-color: rgb(22, 22, 31);
+}
+
+.BoxCard2 {
+    height: 400px;
+    width: 300px;
+    border-radius: 20px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgb(22, 22, 31);
+    transform: translateY(400px);
+    transition: transform 0.5s ease-in-out;
+}
+
+.BoxCard:hover .BoxCard2 {
+    transform: translateY(0);
+}
+
+.Head {
+    text-align: center;
+    font-family: "Audiowide", sans-serif;
+    transform: translateY(140px);
+    color: #fff;
+}
+
+.Info {
+    text-align: center;
+    font-family: "Audiowide", sans-serif;
+    color: #fff;
+    padding: 10px;
+}
+
+#third {
+    height: 695px;
+    width: 100%;
+    background-color: black;
+}
+
+.heading3 {
+    text-align: center;
+    color: #fff;
+    font-family: "Audiowide", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 40px;
+    transform: translateY(-60px);
+}
+
+/* 
+ */
+
+
+swiper-container {
+    width: 1200px;
+    height: 500px;
+    margin-left: 170px;
+}
+
+swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #444;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+
+    swiper-slide img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+.slide1 {
+    background: url("../lib/QuestionGenerate.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.slide2 {
+    background: url("../lib/CheckResponse.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.slide3 {
+    background: url("../lib/QuizHistory.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.slide4 {
+    background: url("../lib/reschedule.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.slide5 {
+    background: url("../lib/questionpaper.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.MainFooter {
+    color: #fff;
+    font-family: "Audiowide", sans-serif;
+    margin-left: 170px;
+}
+
+.social {
+    display: flex;
+    list-style: none;
+    margin-left: 1250px;
+    transform: translateY(-35px);
+}
+
+    .social li {
+        padding: 10px
+    }
+
+.Nav {
+    display: flex;
+    list-style: none;
+    color: #fff;
+    transform: translateY(-670px);
+    font-family: "Audiowide", sans-serif;
+    margin-left: 100px;
+}
+
+    .Nav li {
+        padding: 15px;
+        cursor: pointer;
+    }
+
+.LogoImg {
+    height: 80px;
+    transform: translateY(-30px);
+}
+
+.navlink {
+    color: #fff;
+    text-decoration: none;
+}

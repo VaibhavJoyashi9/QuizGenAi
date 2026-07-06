@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\ASP.NET PROJECT\\AI_asedQuizApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{55023D84-09F4-4256-94E7-23E556269FFF}|AI_asedQuizApplication\\AI_asedQuizApplication.csproj|c:\\users\\admin\\onedrive\\desktop\\asp.net project\\ai_asedquizapplication\\ai_asedquizapplication\\controllers\\quizcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55023D84-09F4-4256-94E7-23E556269FFF}|AI_asedQuizApplication\\AI_asedQuizApplication.csproj|solutionrelative:ai_asedquizapplication\\controllers\\quizcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55023D84-09F4-4256-94E7-23E556269FFF}|AI_asedQuizApplication\\AI_asedQuizApplication.csproj|c:\\users\\admin\\onedrive\\desktop\\asp.net project\\ai_asedquizapplication\\ai_asedquizapplication\\views\\quiz\\quizhistory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55023D84-09F4-4256-94E7-23E556269FFF}|AI_asedQuizApplication\\AI_asedQuizApplication.csproj|solutionrelative:ai_asedquizapplication\\views\\quiz\\quizhistory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QuizHistory.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\ASP.NET PROJECT\\AI_asedQuizApplication\\AI_asedQuizApplication\\Views\\Quiz\\QuizHistory.cshtml",
+              "RelativeDocumentMoniker": "AI_asedQuizApplication\\Views\\Quiz\\QuizHistory.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\ASP.NET PROJECT\\AI_asedQuizApplication\\AI_asedQuizApplication\\Views\\Quiz\\QuizHistory.cshtml",
+              "RelativeToolTip": "AI_asedQuizApplication\\Views\\Quiz\\QuizHistory.cshtml",
+              "ViewState": "AQIAAN4AAAAAAAAAAAAAAO8AAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-13T06:54:04.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QuizController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\ASP.NET PROJECT\\AI_asedQuizApplication\\AI_asedQuizApplication\\Controllers\\QuizController.cs",
+              "RelativeDocumentMoniker": "AI_asedQuizApplication\\Controllers\\QuizController.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\ASP.NET PROJECT\\AI_asedQuizApplication\\AI_asedQuizApplication\\Controllers\\QuizController.cs",
+              "RelativeToolTip": "AI_asedQuizApplication\\Controllers\\QuizController.cs",
+              "ViewState": "AQIAAAUDAAAAAAAAAAAYwBUDAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T15:15:49.283Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

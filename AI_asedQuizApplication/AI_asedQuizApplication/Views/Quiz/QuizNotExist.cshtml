@@ -1,0 +1,22 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Not Found</title>
+    <link rel="stylesheet" href="~/css/QuizNotFoundStyle.css">
+</head>
+<body>
+    <img src="~/lib/QuizNotFound.png" class="Img">
+    <h1 class="heading">Quiz Not Found....! Check Your Code Again.....</h1>
+    <br>
+    <br>
+    <Button class="loginbutton" id="backtologin">Back To Login</Button>
+
+    <script>
+        document.getElementById("backtologin").addEventListener("click", () => {
+            window.location.href = "/Quiz/showLoginPageUser";
+        })
+    </script>
+</body>
+</html>
